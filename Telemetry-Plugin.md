@@ -38,7 +38,8 @@ The game folder is `[plugin] game_directory` in `Scripts/project.toml`, or `WHEE
 
 ## In the game
 
-The game loads plugins **when it starts**, and asks to confirm the advanced SDK features when a plugin is present.
+The game loads plugins **when it starts**. With a plugin present it shows a message about the advanced SDK
+features **at every start** - that is normal, confirm it.
 Wheelstar shows the telemetry as soon as the simulation runs; three seconds without data and it counts the game as
 gone.
 
